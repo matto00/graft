@@ -73,6 +73,7 @@
     "skepticFinalRounds": 2,
     "debugAttempts": 2
   },
+  "ci": { "hasChecks": false },
   "commitTrailer": "Co-Authored-By: Claude <noreply@anthropic.com>",
   "devServers": {
     "frontend": {
